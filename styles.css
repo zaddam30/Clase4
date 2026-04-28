@@ -1,0 +1,68 @@
+#contenedor {
+    width: 800px;       
+    margin: 0 auto;      
+    border: 1px solid #000;
+    padding: 10px;
+  }
+  .titulo{
+    text-decoration: underline;
+  }
+  .amarillo{
+    color :rgb(rgb(255, 208, 0), green, blue)
+  }
+  .colorverde{
+    background-color:green
+  }
+  h2{
+   background-color: #ccc;
+
+  }
+  #tachado{text-decoration: line-through;}
+img{ 
+    display: right;
+    padding: 10px;
+    width: 20%;
+}
+  
+  #cabecera {
+    border: 1px solid #ccc;
+    
+    margin-bottom: 10px;
+    padding: 20px;
+    text-align: center;
+  }
+.textoamarillo{
+    background-color: yellow;
+  }
+.textrojo{
+    color: red;
+  }
+  #textazul{
+    color:lightskyblue
+
+
+  }
+
+#menu {
+    float: left;
+   
+    width: 20%;
+    height: 200px;
+    border: 1px solid #ccc;
+  }
+  #contenido {
+    font-family: Arial, Helvetica, sans-serif;
+    float: left;
+    width: 75%;
+    
+    border: 1px solid #ccc;
+  }
+  
+  #pie {
+    clear: both;  
+    
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+  }
